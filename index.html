@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie Night Planner</title>
+    
+    <!-- Bootstrap 5 CSS CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+        <div class="container">
+            <a class="navbar-brand" href="#">Movie Night Planner</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#movies">Movies</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#snacks">Snacks</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#reviews">Reviews</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#planner">Plan Night</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section text-center text-white py-5">
+        <div class="container">
+            <h1 class="display-4 mb-3">Plan Your Perfect Movie Night!</h1>
+            <p class="lead mb-4">Pick a movie, grab some snacks, and enjoy the show</p>
+            <a href="#planner" class="btn btn-warning btn-lg">Get Started</a>
+        </div>
+    </section>
+
+    <!-- Movie Genres Section with Accordion -->
+    <section id="movies" class="py-5">
+        <div class="container">
+            <h2 class="section-title text-center mb-5">Browse Movie Genres 🎬</h2>
+            
+            <div class="accordion" id="genreAccordion">
+                <!-- Action -->
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseAction">
+                            🔥 Action & Adventure
+                        </button>
+                    </h2>
+                    <div id="collapseAction" class="accordion-collapse collapse show" data-bs-parent="#genreAccordion">
+                        <div class="accordion-body">
+                            <div class="row g-3">
+                                <div class="col-md-4">
+                                    <div class="badge bg-danger">Explosions</div>
+                                    <div class="badge bg-warning text-dark">Car Chases</div>
+                                </div>
+                                <div class="col-md-8">
+                                    Perfect for when you want high energy and non-stop excitement!
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Comedy -->
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseComedy">
+                            😂 Comedy
+                        </button>
+                    </h2>
+                    <div id="collapseComedy" class="accordion-collapse collapse" data-bs-parent="#genreAccordion">
+                        <div class="accordion-body">
+                            <div class="row g-3">
+                                <div class="col-md-4">
+                                    <div class="badge bg-success">Feel Good</div>
+                                    <div class="badge bg-info">Laugh Out Loud</div>
+                                </div>
+                                <div class="col-md-8">
+                                    Great for lifting your mood and having a good time with friends!
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Horror -->
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseHorror">
+                            👻 Horror & Thriller
+                        </button>
+                    </h2>
+                    <div id="collapseHorror" class="accordion-collapse collapse" data-bs-parent="#genreAccordion">
+                        <div class="accordion-body">
+                            <div class="row g-3">
+                                <div class="col-md-4">
+                                    <div class="badge bg-dark">Scary</div>
+                                    <div class="badge bg-secondary">Edge of Seat</div>
+                                </div>
+                                <div class="col-md-8">
+                                    For brave souls who love a good scare and suspense!
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Snacks Section with Cards -->
+    <section id="snacks" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center mb-4">Movie Snacks</h2>
+            
+            <div class="row">
+                <div class="col-md-4 mb-3">
+                    <div class="card">
+                        <div class="card-body text-center">
+                            <h3>🍿</h3>
+                            <h5 class="card-title">Popcorn</h5>
+                            <p class="card-text">Classic movie snack! Sweet or salty, you can't go wrong.</p>
+                            <div class="progress mb-2">
+                                <div class="progress-bar bg-warning" style="width: 95%">95%</div>
+                            </div>
+                            <button class="btn btn-primary btn-sm">Add</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4 mb-3">
+                    <div class="card">
+                        <div class="card-body text-center">
+                            <h3>🍫</h3>
+                            <h5 class="card-title">Candy</h5>
+                            <p class="card-text">Chocolate or gummies - perfect for sweet cravings!</p>
+                            <div class="progress mb-2">
+                                <div class="progress-bar bg-danger" style="width: 80%">80%</div>
+                            </div>
+                            <button class="btn btn-primary btn-sm">Add</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4 mb-3">
+                    <div class="card">
+                        <div class="card-body text-center">
+                            <h3>🥤</h3>
+                            <h5 class="card-title">Drinks</h5>
+                            <p class="card-text">Stay refreshed with your favorite beverages!</p>
+                            <div class="progress mb-2">
+                                <div class="progress-bar bg-info" style="width: 88%">88%</div>
+                            </div>
+                            <button class="btn btn-primary btn-sm">Add</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Carousel -->
+    <section id="reviews" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-4">What People Say</h2>
+            
+            <div id="reviewsCarousel" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <div class="text-center p-5 bg-light">
+                            <p class="lead">"Had an amazing movie night with friends!"</p>
+                            <p><strong>- Sarah</strong></p>
+                        </div>
+                    </div>
+                    
+                    <div class="carousel-item">
+                        <div class="text-center p-5 bg-light">
+                            <p class="lead">"Great way to plan our movie nights!"</p>
+                            <p><strong>- Mike</strong></p>
+                        </div>
+                    </div>
+                    
+                    <div class="carousel-item">
+                        <div class="text-center p-5 bg-light">
+                            <p class="lead">"Simple and fun to use!"</p>
+                            <p><strong>- Emma</strong></p>
+                        </div>
+                    </div>
+                </div>
+                
+                <button class="carousel-control-prev" type="button" data-bs-target="#reviewsCarousel" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#reviewsCarousel" data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Movie Night Planner Form -->
+    <section id="planner" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center mb-4">Plan Your Movie Night</h2>
+            
+            <div class="row justify-content-center">
+                <div class="col-md-8">
+                    <div class="card">
+                        <div class="card-body">
+                            <form id="movieNightForm">
+                                <div class="mb-3">
+                                    <label class="form-label">Date:</label>
+                                    <input type="date" class="form-control" required>
+                                </div>
+
+                                <div class="mb-3">
+                                    <label class="form-label">Number of people:</label>
+                                    <input type="number" class="form-control" min="1" max="20" required>
+                                </div>
+
+                                <div class="mb-3">
+                                    <label class="form-label">Genre:</label>
+                                    <select class="form-select" required>
+                                        <option value="">Choose...</option>
+                                        <option>Action</option>
+                                        <option>Comedy</option>
+                                        <option>Horror</option>
+                                        <option>Drama</option>
+                                        <option>Sci-Fi</option>
+                                    </select>
+                                </div>
+
+                                <div class="mb-3">
+                                    <label class="form-label">Snacks:</label>
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="checkbox" id="popcorn">
+                                        <label class="form-check-label" for="popcorn">Popcorn</label>
+                                    </div>
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="checkbox" id="candy">
+                                        <label class="form-check-label" for="candy">Candy</label>
+                                    </div>
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="checkbox" id="drinks">
+                                        <label class="form-check-label" for="drinks">Drinks</label>
+                                    </div>
+                                </div>
+
+                                <div class="mb-3">
+                                    <label class="form-label">Notes:</label>
+                                    <textarea class="form-control" rows="3"></textarea>
+                                </div>
+
+                                <button type="submit" class="btn btn-primary w-100">Plan My Movie Night!</button>
+                            </form>
+
+                            <!-- Alert -->
+                            <div class="alert alert-success mt-3 d-none" id="successAlert">
+                                Success! Your movie night is planned!
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6">
+                    <h5>Movie Night Planner</h5>
+                    <p>Plan awesome movie nights!</p>
+                </div>
+                <div class="col-md-6 text-end">
+                    <p>© 2024 Movie Night Planner</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5 JS Bundle CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Custom JavaScript -->
+    <script>
+        // Form submission
+        document.getElementById('movieNightForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            document.getElementById('successAlert').classList.remove('d-none');
+            setTimeout(() => {
+                document.getElementById('successAlert').classList.add('d-none');
+                this.reset();
+            }, 3000);
+        });
+    </script>
+</body>
+</html>

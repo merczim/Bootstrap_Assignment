@@ -1,0 +1,101 @@
+/* Custom CSS for Movie Night Planner */
+
+/* Basic styling */
+body {
+    font-family: Arial, sans-serif;
+}
+
+/* Navbar custom color */
+.navbar {
+    background-color: #5a67d8 !important;
+}
+
+/* Hero section */
+.hero-section {
+    background-color: #667eea;
+    min-height: 400px;
+    padding-top: 100px;
+}
+
+/* Buttons */
+.btn-warning {
+    background-color: #ffc107;
+    border: none;
+}
+
+.btn-warning:hover {
+    background-color: #e0a800;
+}
+
+/* Cards */
+.card {
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    transition: transform 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card h3 {
+    font-size: 3rem;
+}
+
+/* Progress bars */
+.progress {
+    height: 20px;
+}
+
+/* Carousel */
+.carousel-item {
+    min-height: 200px;
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+    background-color: #333;
+    border-radius: 50%;
+}
+
+/* Form styling */
+.form-label {
+    font-weight: bold;
+    color: #5a67d8;
+}
+
+/* Alert */
+.alert-success {
+    background-color: #48bb78;
+    color: white;
+    border: none;
+}
+
+/* Footer */
+footer {
+    background-color: #2d3748 !important;
+}
+
+/* Section headings */
+h2 {
+    color: #5a67d8;
+    font-weight: bold;
+}
+
+/* Accordion custom colors */
+.accordion-button {
+    background-color: #5a67d8;
+    color: white;
+}
+
+.accordion-button:not(.collapsed) {
+    background-color: #4c51bf;
+    color: white;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .hero-section {
+        padding-top: 50px;
+        min-height: 300px;
+    }
+}
